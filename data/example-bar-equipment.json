@@ -1,0 +1,58 @@
+[
+  {
+    "id": "espresso-1",
+    "name": "Espresso Machine",
+    "width": 600,
+    "depth": 500,
+    "zone": "BAR",
+    "corridorFacing": "FRONT",
+    "mustAgainstWall": true,
+    "canRotate": false,
+    "boundingBox": {
+      "width": 600,
+      "depth": 500
+    }
+  },
+  {
+    "id": "pos-1",
+    "name": "POS System",
+    "width": 400,
+    "depth": 300,
+    "zone": "BAR",
+    "corridorFacing": "FRONT",
+    "mustAgainstWall": false,
+    "canRotate": true,
+    "boundingBox": {
+      "width": 400,
+      "depth": 300
+    }
+  },
+  {
+    "id": "sink-1",
+    "name": "Bar Sink",
+    "width": 500,
+    "depth": 400,
+    "zone": "BAR",
+    "corridorFacing": "FRONT",
+    "mustAgainstWall": true,
+    "canRotate": false,
+    "boundingBox": {
+      "width": 500,
+      "depth": 400
+    }
+  },
+  {
+    "id": "fridge-1",
+    "name": "Under Counter Fridge",
+    "width": 600,
+    "depth": 600,
+    "zone": "BAR",
+    "corridorFacing": "FRONT",
+    "mustAgainstWall": true,
+    "canRotate": false,
+    "boundingBox": {
+      "width": 600,
+      "depth": 600
+    }
+  }
+]

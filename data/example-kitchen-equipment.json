@@ -1,0 +1,58 @@
+[
+  {
+    "id": "stove-1",
+    "name": "Commercial Stove",
+    "width": 900,
+    "depth": 800,
+    "zone": "KITCHEN",
+    "corridorFacing": "FRONT",
+    "mustAgainstWall": true,
+    "canRotate": false,
+    "boundingBox": {
+      "width": 900,
+      "depth": 800
+    }
+  },
+  {
+    "id": "prep-1",
+    "name": "Prep Table",
+    "width": 1200,
+    "depth": 600,
+    "zone": "KITCHEN",
+    "corridorFacing": "FRONT",
+    "mustAgainstWall": false,
+    "canRotate": true,
+    "boundingBox": {
+      "width": 1200,
+      "depth": 600
+    }
+  },
+  {
+    "id": "fridge-kitchen-1",
+    "name": "Kitchen Fridge",
+    "width": 800,
+    "depth": 700,
+    "zone": "KITCHEN",
+    "corridorFacing": "FRONT",
+    "mustAgainstWall": true,
+    "canRotate": false,
+    "boundingBox": {
+      "width": 800,
+      "depth": 700
+    }
+  },
+  {
+    "id": "sink-kitchen-1",
+    "name": "Washing Sink",
+    "width": 1000,
+    "depth": 600,
+    "zone": "KITCHEN",
+    "corridorFacing": "FRONT",
+    "mustAgainstWall": true,
+    "canRotate": false,
+    "boundingBox": {
+      "width": 1000,
+      "depth": 600
+    }
+  }
+]
